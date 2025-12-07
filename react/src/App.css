@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f6ff;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+div {
+  text-align: center;
+  padding: 20px;
+  background: white;
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 200px;
+}
+
+h2 {
+  font-size: 45px;
+  /* margin-bottom: 20px; */
+  margin: 200px 200px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  font-weight: bold;
+  border-radius: 5px;
+  border: 2px solid blue;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* hover effect */
+button:hover {
+  background: blue;
+  color: white;
+}
